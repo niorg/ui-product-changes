@@ -32199,6 +32199,130 @@
       "videos": {}
     },
     {
+      "deviceType": "access-point",
+      "deviceTypes": [
+        "access-point"
+      ],
+      "guids": [
+        "11673b51-5af7-4c09-aa4a-68014cf55103"
+      ],
+      "icon": {
+        "id": "695a2e2f-2ad2-4182-ac23-5cddeb0ed340",
+        "resolutions": [
+          [
+            25,
+            25
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            51,
+            51
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            101,
+            101
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            129,
+            129
+          ],
+          [
+            256,
+            256
+          ],
+          [
+            257,
+            257
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            1000,
+            1000
+          ]
+        ]
+      },
+      "id": "1652a474-d671-41e9-9108-be1c39bdccc0",
+      "images": {
+        "default": "47339d9fa68777390ee53bab41a33e81",
+        "nopadding": "cd5fe06c749ad1260432903b6e27853f",
+        "topology": "de6469a14bb786af217eccfd4e024c99"
+      },
+      "line": {
+        "id": "unifi-network",
+        "name": "UniFi"
+      },
+      "minAdoptVersion": {
+        "net": "10.5.0"
+      },
+      "product": {
+        "abbrev": "U7 Mesh Wall",
+        "name": "Access Point U7 Mesh Wall"
+      },
+      "shortnames": [
+        "U7-Mesh-Wall",
+        "U7MW"
+      ],
+      "sku": "U7-Mesh-Wall",
+      "sysid": "a6bf",
+      "sysids": [
+        "a6bf"
+      ],
+      "triplets": [],
+      "unifi": {
+        "adoptability": "adoptable",
+        "network": {
+          "chipset": "r",
+          "deviceCapabilities": [
+            "ACCESS_POINT",
+            "HAS_CLIENTS",
+            "VPORT",
+            "THREAD_BORDER_ROUTER",
+            "WIRELESS_UPLINK_ONLY"
+          ],
+          "ethernetMaxSpeedMegabitsPerSecond": 2500,
+          "features": {
+            "atfDisabled": true,
+            "ax": true,
+            "bandsteer": true,
+            "be": true,
+            "gen": 2
+          },
+          "minimumFirmwareRequired": "7.0.0",
+          "model": "UAPA6BF",
+          "numberOfPorts": 1,
+          "radios": {
+            "na": {
+              "gain": 6,
+              "maxPower": 24,
+              "maxSpeedMegabitsPerSecond": 4324
+            },
+            "ng": {
+              "gain": 6,
+              "maxPower": 23,
+              "maxSpeedMegabitsPerSecond": 688
+            }
+          },
+          "systemIdHexadecimal": "a6bf",
+          "type": "uap"
+        }
+      },
+      "videos": {}
+    },
+    {
       "compliance": {
         "anatel": "08999-24-08356",
         "fcc": "SWX-UKPRO",
@@ -45722,12 +45846,12 @@
           "chipset": "b",
           "deviceCapabilities": [
             "WIRELESS_SWITCH",
-            "HAS_CLIENTS",
-            "ACCESS_POINT_SWITCH",
             "AUTOLINK_ELEMENT",
-            "BRIDGE",
+            "ACCESS_POINT_SWITCH",
+            "HAS_CLIENTS",
+            "HAS_TEMPERATURE_SENSOR",
             "ELEMENT_WITH_UPLINK_PRIORITY",
-            "HAS_TEMPERATURE_SENSOR"
+            "BRIDGE"
           ],
           "diagram": [
             "01"
@@ -85530,5 +85654,5 @@
       "videos": {}
     }
   ],
-  "version": "8f35c6d915f720ef562c9a221e989df8ef1e22d6"
+  "version": "7d3608d124f5f86d5918655ab67b243ae3837463"
 }
