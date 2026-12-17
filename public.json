@@ -46270,11 +46270,11 @@
           "chipset": "b",
           "deviceCapabilities": [
             "WIRELESS_SWITCH",
-            "HAS_TEMPERATURE_SENSOR",
-            "HAS_CLIENTS",
-            "ACCESS_POINT_SWITCH",
-            "AUTOLINK_ELEMENT",
             "BRIDGE",
+            "AUTOLINK_ELEMENT",
+            "ACCESS_POINT_SWITCH",
+            "HAS_CLIENTS",
+            "HAS_TEMPERATURE_SENSOR",
             "ELEMENT_WITH_UPLINK_PRIORITY"
           ],
           "diagram": [
@@ -87532,5 +87532,5 @@
       "videos": {}
     }
   ],
-  "version": "3467fe74222180797b910d52b4c113adcce7fb2a"
+  "version": "1e0a58fc509f610ba797c6ee7018b92002029350"
 }
