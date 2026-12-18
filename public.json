@@ -11413,6 +11413,7 @@
         "nopadding": "02246dbee4a24557dce8e6220fdd8d9e",
         "topology": "da479f23803fc59f72a5109473fc739f"
       },
+      "isWOLSupported": true,
       "line": {
         "id": "unifi-drive",
         "name": "UniFi Drive"
@@ -54145,6 +54146,7 @@
         "nopadding": "94d4c346db3b352c1906546dc6cbb1c4",
         "topology": "3afbf0d8d27b5a6c7b21db0f602b5719"
       },
+      "isWOLSupported": true,
       "line": {
         "id": "unifi-drive",
         "name": "UniFi Drive"
@@ -54285,6 +54287,7 @@
         "nopadding": "0d75f67b979a6903cde7887bee1f53f0",
         "topology": "735dd7d5d444ac8ba86c378bfb553ea5"
       },
+      "isWOLSupported": true,
       "line": {
         "id": "unifi-drive",
         "name": "UniFi Drive"
@@ -54421,6 +54424,7 @@
         "nopadding": "40dc01ad434a0c388e5204f3cbce35cf",
         "topology": "d6f0ca054e1dd5c1a72eecda2d008cde"
       },
+      "isWOLSupported": true,
       "line": {
         "id": "unifi-drive",
         "name": "UniFi Drive"
@@ -54555,6 +54559,7 @@
         "nopadding": "1146ce26765732b0a99a52eb83adb84a",
         "topology": "5306d8d7ba3aa80e9b4e652b0a03d122"
       },
+      "isWOLSupported": true,
       "line": {
         "id": "unifi-drive",
         "name": "UniFi Drive"
@@ -54835,6 +54840,7 @@
         "rack": "a6bb0b6bdf9bcb730a1bf2e729168dca",
         "topology": "a20b8a9787c56560d7d8dadee7909900"
       },
+      "isWOLSupported": true,
       "line": {
         "id": "unifi-drive",
         "name": "UniFi Drive"
@@ -54981,6 +54987,7 @@
         "rack": "10b920c9eca9b9facc47a3c42e3110f8",
         "topology": "3f5e33b73aee95daa1d9957f20eb70a8"
       },
+      "isWOLSupported": true,
       "line": {
         "id": "unifi-drive",
         "name": "UniFi Drive"
@@ -87532,5 +87539,5 @@
       "videos": {}
     }
   ],
-  "version": "1e0a58fc509f610ba797c6ee7018b92002029350"
+  "version": "96113359ec01ea498120430a02adfb8599651a95"
 }
